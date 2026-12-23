@@ -8,6 +8,9 @@ It is important to provide the information how many records will come in or you 
 
 You can also setup the delimiter between the values in the out going line (the denormalized value chain) and also setup an eclosure for the value.
 
+## Compatibility
+The component works with Talend Studio and with [Talaxie](https://talaxie.github.io/) ([talaxie.deilink.fr](https://talaxie.deilink.fr)), the open source alternative to Talend Studio.
+
 ## This is how a demo job looks like with the output:
 
 ![Example Job](https://github.com/jlolling/talendcomp_tDenormalizeInChunks/blob/master/doc/tDenormalizeInChunks_demo_jobdesign.png)
